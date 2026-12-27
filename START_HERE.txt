@@ -1,0 +1,15 @@
+VS Code: File > Open Folder > KnowledgeFlow-AI, then Terminal > New Terminal (Windows)
+Python 3.12 or 3.11 must be installed. Internet is needed for setup and the first model download.
+
+1) .\setup.bat    install + tests (first time only)
+2) .\train.bat    LoRA training + base vs LoRA report (first time only)
+3) .\run.bat      start the app: http://localhost:8501
+Quick check without any model: .\demo.bat  (not an LLM; do not submit its answers as LLM output)
+Stop: Ctrl+C, and close the API window. Run only one of run.bat / demo.bat at a time.
+
+REQUIREMENT -> FILE -> WHAT TO SHOW
+1 Pretrained LLM  backend/llm.py          sidebar shows Qwen model
+2 RAG             backend/rag.py          Ask: "When is the library open?" + sources
+3 LoRA            training/train_lora.py  models/lora_adapter/metrics.json, evaluation_report.md
+4 Deployment      backend/, frontend/, Dockerfile   running app, http://localhost:8000/docs
+5 Agentic AI      backend/agent.py        Agent: "list documents then calculate 1500 * 4"
