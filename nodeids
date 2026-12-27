@@ -1,0 +1,17 @@
+[
+  "tests/test_app.py::test_agent_citations_keep_counting",
+  "tests/test_app.py::test_agent_multi_step",
+  "tests/test_app.py::test_bad_uploads[a.exe-x]",
+  "tests/test_app.py::test_bad_uploads[a.pdf-bad]",
+  "tests/test_app.py::test_bad_uploads[a.txt-]",
+  "tests/test_app.py::test_bad_uploads[a.txt-data3]",
+  "tests/test_app.py::test_blank_question",
+  "tests/test_app.py::test_calculator_is_safe",
+  "tests/test_app.py::test_chunks_overlap_and_keep_last_word",
+  "tests/test_app.py::test_dataset_and_scoring",
+  "tests/test_app.py::test_duplicate_upload_is_rejected",
+  "tests/test_app.py::test_path_is_stripped",
+  "tests/test_app.py::test_summarize_plan",
+  "tests/test_app.py::test_unrelated_question",
+  "tests/test_app.py::test_upload_ask_delete"
+]
